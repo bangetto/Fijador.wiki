@@ -16,3 +16,11 @@ These issues are hold back for various reasons, but once the concerns are solved
 **Fix:** Modify the shield's model to render properly
 
 **Concern:** You can't wear shields without commands on your head, in alpha the pack should focus on more mainstream issues.
+
+
+## [MC-94829](https://bugs.mojang.com/browse/MC-94829)
+> Donkey/mule's chest does not become Christmas textured on Christmas
+
+**Fix:** Replace the donkey's chest texture when the chests are present textures using the [Respackopts](https://modrinth.com/mod/respackopts) mod
+
+**Concern:** Shouldn't add mod dependencies till beta or stable
