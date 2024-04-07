@@ -1,7 +1,7 @@
 # MC-50000 till MC-100000
 
 ## MC-86135
-Banner patterns on shields and banners look different despite having identical designs
+> Banner patterns on shields and banners look different despite having identical designs
 
 **Solution**
 - Changed shield pattern textures to match the ones on banners
@@ -15,14 +15,14 @@ Banner patterns on shields and banners look different despite having identical d
 
 
 ## [MC-91869](https://bugs.mojang.com/browse/MC-91869)
-Mob heads/skulls (except dragon head) are barely recognizable as such when held (held awkwardly in first person view)
+> Mob heads/skulls (except dragon head) are barely recognizable as such when held (held awkwardly in first person view)
 
 **Solution**
 - Changed rotation of heads when held to look better
 
 
 ## [MC-92274](https://bugs.mojang.com/browse/MC-92274)
-Some blocks are held incorrectly in third-person
+> Some blocks are held incorrectly in third-person
 
 **Solution**
 - Changed how they are displayed in third-person using their model files
