@@ -26,3 +26,15 @@
 
 **Solution**
 - Changed how they are displayed in third-person using their model files
+
+---
+
+# MC-100000 till MC-150000
+
+## [MC-104092](https://bugs.mojang.com/browse/MC-104092)
+> Some plants float on farmland
+
+**Solution:**
+- Put affected plants one pixel down
+
+_Comment: Still effects big dripleafs and pink petals_
