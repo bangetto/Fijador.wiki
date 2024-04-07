@@ -5,6 +5,12 @@
 ***
 
 
+## [MC-104092](https://bugs.mojang.com/browse/MC-104092)
+> Some plants float on farmland
+### Only big dripleafs and pink petals
+The solution for the other affected plant's doesn't works on big dripleafs because the texture would had to be stretched introducing pixel-inconsistencies, and would introduce Z-fighting for pink petals
+
+
 ## [MC-143585](https://bugs.mojang.com/browse/MC-143585)
 > Bell's UV/model elements are upside down
 
